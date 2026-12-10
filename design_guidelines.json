@@ -1,0 +1,366 @@
+{
+  "theme_strategy": {
+    "default_mode": "light",
+    "mode_support": "light_and_dark_toggle",
+    "theme_archetype": "ORGANIC & EARTHY (Sahyadri Western Ghats Trail Discovery)",
+    "description": "Inspired by the lush monsoon and misty Sahyadri mountain ranges across Maharashtra (Kalsubai, Harishchandragad, Rajmachi, Devkund, Torna). Blends deep forest canopy greens with warm stone off-white canvases, earthy sage accents, and high-visibility sunset terracotta badges and triggers."
+  },
+  "typography": {
+    "headline_font": "Poppins",
+    "headline_import": "@fontsource/poppins/600.css",
+    "body_font": "Inter Variable",
+    "body_import": "@fontsource-variable/inter",
+    "css_font_family_heading": "'Poppins', sans-serif",
+    "css_font_family_sans": "'Inter Variable', sans-serif",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "hero_title": "font-heading font-semibold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight",
+      "section_title": "font-heading font-semibold text-2xl sm:text-3xl tracking-tight text-foreground",
+      "card_title": "font-heading font-medium text-lg sm:text-xl text-foreground",
+      "labels_overlines": "font-sans uppercase text-xs font-semibold tracking-[0.15em] text-muted-foreground",
+      "price_badge": "font-heading font-bold text-lg sm:text-xl text-primary",
+      "body_copy": "font-sans text-base leading-relaxed text-foreground"
+    }
+  },
+  "colors": {
+    "palette": {
+      "forest_green_primary": "#244D3B",
+      "forest_green_hover": "#1A382B",
+      "forest_green_dark_mode": "#3E7D63",
+      "sage_green_secondary": "#A8C3A0",
+      "sage_green_light": "#E9EFE8",
+      "sunset_orange_accent": "#F4A261",
+      "sunset_orange_hover": "#E76F51",
+      "warm_canvas_bg": "#F8F7F2",
+      "pure_white_card": "#FFFFFF",
+      "charcoal_dark_text": "#1A2E24",
+      "muted_slate_gray": "#5A6E63",
+      "subtle_border_sand": "#E4E1D3",
+      "dark_page_bg": "#121C17",
+      "dark_card_bg": "#1A2822",
+      "dark_border": "#283D34"
+    },
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8F7F2",
+        "on_bg": "#1A2E24",
+        "on_bg_muted": "#5A6E63",
+        "roles": {
+          "link": "#244D3B",
+          "error": "#D32F2F",
+          "success": "#2E7D32",
+          "warning": "#E65100"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#1A2E24",
+        "on_bg_muted": "#5A6E63",
+        "roles": {
+          "link": "#244D3B",
+          "error": "#D32F2F",
+          "success": "#2E7D32",
+          "warning": "#E65100"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#121C17",
+        "guarantee": "scrim: linear-gradient(180deg, rgba(18, 28, 23, 0.72) 0%, rgba(18, 28, 23, 0.85) 100%)",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#E0E7E2",
+        "roles": {
+          "link": "#F4A261",
+          "error": "#FF8A80",
+          "success": "#A8C3A0",
+          "warning": "#FFD180"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#1A2E24",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#A8C3A0",
+        "roles": {
+          "link": "#F4A261",
+          "error": "#FF8A80",
+          "success": "#A8C3A0"
+        }
+      },
+      {
+        "name": "availability_badge_available",
+        "kind": "solid",
+        "bg": "#E8F5E9",
+        "on_bg": "#1B5E20",
+        "on_bg_muted": "#2E7D32"
+      },
+      {
+        "name": "availability_badge_limited",
+        "kind": "solid",
+        "bg": "#FFF3E0",
+        "on_bg": "#E65100",
+        "on_bg_muted": "#BF360C"
+      },
+      {
+        "name": "availability_badge_sold_out",
+        "kind": "solid",
+        "bg": "#FFEBEE",
+        "on_bg": "#C62828",
+        "on_bg_muted": "#B71C1C"
+      },
+      {
+        "name": "availability_badge_confirm",
+        "kind": "solid",
+        "bg": "#ECEFF1",
+        "on_bg": "#37474F",
+        "on_bg_muted": "#455A64"
+      },
+      {
+        "name": "dark_page",
+        "kind": "solid",
+        "bg": "#121C17",
+        "on_bg": "#F1F5F2",
+        "on_bg_muted": "#9FB5A8",
+        "roles": {
+          "link": "#A8C3A0",
+          "error": "#FF8A80",
+          "success": "#81C784"
+        }
+      },
+      {
+        "name": "dark_panel",
+        "kind": "solid",
+        "bg": "#1A2822",
+        "on_bg": "#F1F5F2",
+        "on_bg_muted": "#9FB5A8",
+        "roles": {
+          "link": "#A8C3A0",
+          "error": "#FF8A80",
+          "success": "#81C784"
+        }
+      }
+    ],
+    "accent": "#F4A261",
+    "on_accent": "#1A2E24"
+  },
+  "entry_surfaces": {
+    "/": "split atmospheric hero with Sahyadri mist background, interactive floating multi-parameter trek search box with quick date chips, and direct weekend discovery shortcuts",
+    "/explore": "split-pane search view — collapsible multi-facet filters sidebar on left, responsive bento grid and list view of verified trek events on right with sorting controls",
+    "/finder": "conversational natural-language query interface with prompt recommendations and real-time interpreted filter chips",
+    "/compare": "multi-column comparative analysis matrix table grouping organizers, difficulty, inclusions, price, and pickup points",
+    "/saved": "curated personal wishlist board with notification alert triggers and departure city filters",
+    "/alerts": "notification preferences center with customized Telegram/Email alert subscriptions for newly crawled weekend Sahyadri treks",
+    "/admin": "high-density operations dashboard with real-time crawler logs, organizer management, event CRUD, and instant sync triggers",
+    "/about": "editorial storytelling page highlighting the Sahyadri trekking ecosystem, safety guidelines, and crawler transparency"
+  },
+  "component_structure_and_layout": {
+    "header_nav": {
+      "style": "sticky top-0 z-50 backdrop-blur-xl bg-[#F8F7F2]/85 dark:bg-[#121C17]/85 border-b border-[#E4E1D3] dark:border-[#283D34]",
+      "elements": [
+        "Brand Logo: Mountain Peak Glyph + 'TrekNow' text in Forest Green (#244D3B)",
+        "Desktop Links: 'Home', 'Explore Treks', 'This Weekend', 'Trek Finder', 'Compare', 'Saved Treks', 'About'",
+        "Right Controls: Departure City Selector (Mumbai/Pune/Nashik/Thane/Navi Mumbai), Light/Dark toggle, 'Alerts' button, 'Admin Dashboard' badge link",
+        "Mobile Navigation: Sheet/Drawer menu with all links and city switchers"
+      ]
+    },
+    "hero_search_pill": {
+      "container_style": "bg-white dark:bg-[#1A2822] shadow-[0_12px_40px_rgba(36,77,59,0.12)] border border-[#E4E1D3] dark:border-[#283D34] rounded-2xl md:rounded-3xl p-4 sm:p-6 lg:p-8 max-w-5xl mx-auto -mt-16 md:-mt-24 relative z-20",
+      "fields": [
+        "Departure City dropdown (Mumbai, Pune, Nashik, Thane, Navi Mumbai, All)",
+        "Destination Search / Select with instant 'Anywhere — Surprise Me' magic chip",
+        "Quick Date Selection Pills (Tomorrow, This Saturday, This Sunday, This Weekend, Next Weekend, Custom Datepicker)",
+        "Max Budget Slider or quick brackets (<₹1000, ₹1000-₹2000, ₹2000-₹3500, Any)",
+        "Difficulty Pills (Easy, Moderate, Difficult, Thrill/Endurance)",
+        "Action Buttons: Primary 'Find My Trek' (Sunset Orange #F4A261 with search icon), Secondary 'Explore All Upcoming Treks'"
+      ]
+    },
+    "trek_card_anatomy": {
+      "style": "group relative bg-white dark:bg-[#1A2822] border border-[#E4E1D3] dark:border-[#283D34] rounded-2xl overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between",
+      "elements": [
+        "Card Image: 16:10 aspect ratio with subtle zoom on hover, lazy loading, fallback mountain pattern",
+        "Badges overlaid: Availability status pill ('Available', 'Limited (3 seats left)', 'Sold Out', 'Contact to Confirm', 'Cancelled'), Difficulty pill ('Easy' / 'Moderate' / 'Challenging'), Pickups pill ('Mumbai & Pune')",
+        "Heart bookmark button (top right) + Compare checkbox (top left)",
+        "Organizer Info: Organizer avatar/logo + verified checkmark + rating/reviews count",
+        "Event Title & Destination: Prominent font-heading H3 (e.g. 'Kalsubai Peak Monsoon Trek')",
+        "Event Metadata row: Date (e.g., 'Sat, 14 Dec'), Duration ('1 Day / Night Trek'), Distance/Elevation ('1646m')",
+        "Price: Big bold ₹ currency display with transparent breakdown (Includes Travel + Meals + Guide)",
+        "Direct Contact Deep-Links & CTAs: WhatsApp (prefilled template), Call Now, Instagram link, Book Now / Organizer Source URL, 'View Details' link"
+      ]
+    },
+    "whatsapp_composer_modal": {
+      "purpose": "Seamless communication with trek organizer without manual copy-pasting",
+      "features": [
+        "Organizer direct phone number and business name",
+        "Editable prefilled text: 'Hi [Organizer], I found your [Trek Name] on [Date] for ₹[Price] on TrekNow. Are [X] slots available from [Departure City]?'",
+        "Quick Slot Counter (1, 2, 4, 6+ people)",
+        "One-click 'Open WhatsApp Web / App' + 'Copy Message' button"
+      ]
+    },
+    "natural_language_trek_finder": {
+      "purpose": "Conversational prompt parser that breaks user intent into live interactive filters",
+      "sample_prompts": [
+        "Weekend monsoon waterfall trek near Pune under 1500 for beginners",
+        "Night trek to Kalsubai from Mumbai this Saturday with transportation",
+        "Difficult fort trek in Nashik next weekend with rappelling"
+      ],
+      "visuals": "Rich input box with live tag generator chips that sync directly with the catalog"
+    },
+    "compare_matrix": {
+      "style": "Side-by-side sticky column layout on desktop, swipeable cards on mobile",
+      "criteria": [
+        "Destination & Peak Elevation",
+        "Organizer Name & Verified Rating",
+        "Price per person (INR ₹)",
+        "Departure Cities & Pickup Points",
+        "Inclusions (Bus, Breakfast, Lunch, First Aid, Forest entry)",
+        "Trek Duration & Grade",
+        "Current Slot Availability",
+        "Direct Booking / Contact Link"
+      ]
+    },
+    "admin_dashboard": {
+      "style": "High-density clean data view with tabs for Crawl Activity, Live Events (CRUD), Organizers Directory, and System Metrics",
+      "features": [
+        "Stat cards: Total Active Treks, Crawled Organizers, Weekend Seat Capacity, Fresh Crawls Today",
+        "Manual Crawler Trigger button ('Run Live Refresh')",
+        "Event management table with search, inline status toggle (Available/Limited/Sold Out), price editor, and delete/approve actions",
+        "Organizer verification status toggle"
+      ]
+    }
+  },
+  "media_and_image_assets": {
+    "hero_and_banners": [
+      {
+        "category": "hero_background",
+        "description": "Dramatic Sahyadri lush green mountains under mist and skies",
+        "url": "https://images.unsplash.com/photo-1750766514909-67a9f1c2023b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxzYWh5YWRyaSUyMG1vdW50YWlucyUyMHdlc3Rlcm4lMjBnaGF0cyUyMGdyZWVufGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Sahyadri Mountains Western Ghats Maharashtra"
+      },
+      {
+        "category": "monsoon_trekkers",
+        "description": "Hikers with backpacks walking along lush mountain trail in Sahyadri fog",
+        "url": "https://images.unsplash.com/photo-1788204750232-e3d895d41d8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxtb25zb29uJTIwdHJla2tpbmclMjBtb3VudGFpbiUyMHRyYWlsJTIwaGlrZXJzfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Hikers on mountain trail in Maharashtra"
+      }
+    ],
+    "trek_destinations": [
+      {
+        "destination": "Devkund Waterfall / Tamhini Ghat Trek",
+        "url": "https://images.unsplash.com/photo-1692626453173-7af2d5b64426?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwzfHx3YXRlcmZhbGwlMjBmb3J0JTIwdHJlayUyMG1haGFyYXNodHJhfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹1,299",
+        "organizer": "Sahyadri Rangers",
+        "location": "Bhira, Pune District"
+      },
+      {
+        "destination": "Harishchandragad & Konkan Kada Trek",
+        "url": "https://images.unsplash.com/photo-1750766515250-041d45e76021?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwzfHxzYWh5YWRyaSUyMG1vdW50YWlucyUyMHdlc3Rlcm4lMjBnaGF0cyUyMGdyZWVufGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹1,850",
+        "organizer": "TrekPanda Mumbai",
+        "location": "Ahmednagar / Malshej Ghat"
+      },
+      {
+        "destination": "Kalsubai Peak (Highest Peak in Maharashtra)",
+        "url": "https://images.unsplash.com/photo-1750766514691-d3f94f7bc024?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxzYWh5YWRyaSUyMG1vdW50YWlucyUyMHdlc3Rlcm4lMjBnaGF0cyUyMGdyZWVufGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹1,399",
+        "organizer": "Bhatkanti Explorers Pune",
+        "location": "Bhandardara, Igatpuri"
+      },
+      {
+        "destination": "Rajmachi Fort & Fireflies Camping",
+        "url": "https://images.unsplash.com/photo-1521206644285-8db1549e484f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwyfHx3YXRlcmZhbGwlMjBmb3J0JTIwdHJlayUyMG1haGFyYXNodHJhfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹1,650",
+        "organizer": "Mumbai Travellers Club",
+        "location": "Lonavala / Karjat"
+      },
+      {
+        "destination": "Aadrai Jungle & Secret Waterfall Trail",
+        "url": "https://images.unsplash.com/photo-1692214661061-085e8c99a9d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHw0fHx3YXRlcmZhbGwlMjBmb3J0JTIwdHJlayUyMG1haGFyYXNodHJhfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹1,150",
+        "organizer": "WildTrails Maharashtra",
+        "location": "Malshej Ghat"
+      },
+      {
+        "destination": "Torna Fort & Sinhagad Ridge Traverse",
+        "url": "https://images.unsplash.com/photo-1788770602606-dbea5ba806e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxtb25zb29uJTIwdHJla2tpbmclMjBtb3VudGFpbiUyMHRyYWlsJTIwaGlrZXJzfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹999",
+        "organizer": "Pune Hikers Collective",
+        "location": "Velhe, Pune"
+      },
+      {
+        "destination": "Harihar Fort (Iconic Vertical Rock Steps)",
+        "url": "https://images.unsplash.com/photo-1621578847110-61f6cf5a3d9e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwxfHx3YXRlcmZhbGwlMjBmb3J0JTIwdHJlayUyMG1haGFyYXNodHJhfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹1,450",
+        "organizer": "Nashik Adventure Squad",
+        "location": "Trimbakeshwar, Nashik"
+      },
+      {
+        "destination": "Sandhan Valley — Valley of Shadows Rappelling",
+        "url": "https://images.unsplash.com/photo-1759513293475-6f690d64bab9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHxtb25zb29uJTIwdHJla2tpbmclMjBtb3VudGFpbiUyMHRyYWlsJTIwaGlrZXJzfGVufDB8fHx8MTc5Njg2OTgzNHww&ixlib=rb-4.1.0&q=85",
+        "price": "₹2,499",
+        "organizer": "Sahyadri Adventure Guild",
+        "location": "Samrad, Bhandardara"
+      }
+    ]
+  },
+  "motion": {
+    "libraries": [
+      "motion/react"
+    ],
+    "patterns": {
+      "card_hover": "hover:-translate-y-1 hover:shadow-xl transition-transform duration-200 ease-out",
+      "button_press": "active:scale-[0.98] transition-transform duration-100",
+      "filter_chips": "transition-colors duration-150 ease-in-out",
+      "staggered_entrance": "initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25, ease: 'easeOut' }}"
+    },
+    "accessibility_reduced_motion": "All motion.div elements must wrap variants with media query or standard Tailwind motion-reduce:transition-none"
+  },
+  "accessibility": {
+    "contrast_standard": "APCA & WCAG AA 4.5:1 minimum on all interactive labels, titles, and body content",
+    "keyboard_navigation": "Interactive chips, cards, inputs, and modals must provide distinct :focus-visible ring outline (ring-2 ring-primary ring-offset-2)",
+    "aria_roles": "Availability badges must include screen reader descriptions; WhatsApp composer must label external actions; Compare table must have accessible column headers",
+    "data_testids": "All interactive controls, search filters, trek cards, book buttons, save hearts, and admin controls MUST contain explicit kebab-case data-testid attributes"
+  },
+  "instructions_to_main_agent": {
+    "app_shell_and_routes": [
+      "Route '/': Home landing with Hero, floating search bar, quick date chips, curated collections ('This Weekend', 'Last-Minute Slots', 'Budget Under ₹1000', 'Beginner Friendly', 'Recently Verified', 'Top Organizers in Maharashtra')",
+      "Route '/explore': Full catalog with filter sidebar (cities, price range, difficulty, date picker, organizer, duration, inclusions), sort dropdown, card/list layout toggle, compare bar, and alternatives banner",
+      "Route '/finder': Natural language search box with rule-based regex and keyword interpreter generating real-time filter chips",
+      "Route '/trek/:id': Comprehensive detail page with photo gallery, itinerary timeline, organizer profile card, verified amenities list, pickup schedule table, similar treks, and prefilled WhatsApp direct inquiry panel",
+      "Route '/compare': Multi-trek comparison side-by-side matrix table with highlight differences toggle and quick removal",
+      "Route '/saved': Bookmarked treks board with export/share options and quick alert triggers",
+      "Route '/alerts': Notification center with mock/live subscription to custom trek triggers by budget and destination",
+      "Route '/admin': Operations command center with crawler logs, organizer verification, event creation modal, and manual refresh simulation",
+      "Route '/about', '/privacy', '/terms': Trust and transparency documentation"
+    ],
+    "cultural_and_regional_cues": [
+      "Currency: Always format prices in Indian Rupees symbol '₹' (e.g. ₹1,299 / person)",
+      "Departure Cities: Prominently feature Mumbai (Dadar, Borivali, Thane, Vashi pickups), Pune (FC Road, Wakad, Swargate), Nashik, Thane, Navi Mumbai",
+      "Availability Badges: Available (Soft Green #E8F5E9), Limited (<5 spots, Warm Orange #FFF3E0), Sold Out (Rose Red #FFEBEE), Contact to Confirm (Slate #ECEFF1), Cancelled (Gray)",
+      "Organizer Contact deep-links: WhatsApp is the #1 communication channel for Sahyadri trek clubs; provide prefilled WhatsApp web/app links with one-tap copy"
+    ],
+    "component_reuse": [
+      "Use pre-installed components from '@/components/ui' (button, badge, card, dialog, sheet, tabs, select, popover, calendar, input, label, table, sonner)",
+      "Toast notifications: Trigger `toast.success(...)` and `toast.info(...)` from 'sonner' on trek bookmark, message copy, and crawler triggers"
+    ]
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Avoid visual monotony: use organic forest palette with warm sand canvas #F8F7F2, rounded pill buttons, and subtle layered borders",
+    "Do NOT use pure black #000000; use #1A2E24 for high-contrast rich dark green text in light mode",
+    "Hero image MUST use proper scrim gradient overlay so text remains 100% legible without dimming the mountain scenery",
+    "Always provide realistic seed data for at least 12-16 authentic Maharashtra treks and top organizers (e.g. TrekPanda, Sahyadri Rangers, Mumbai Travellers, Bhatkanti Explorers, WildTrails)",
+    "Maintain high responsiveness across mobile, tablet, and desktop with dedicated sticky bottom navigation or drawer on mobile devices"
+  ]
+}
